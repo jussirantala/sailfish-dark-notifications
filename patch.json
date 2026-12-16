@@ -6,5 +6,5 @@
   "infos": {
     "maintainer": "jussirantala"
   },
-  "compatible": ["5.2.0.*"]
+  "compatible": ["5.2.0.22"]
 }
