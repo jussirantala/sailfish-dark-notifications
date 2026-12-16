@@ -1,0 +1,10 @@
+{
+  "name": "sailfish-dark-notifications",
+  "display_name": "Dark notification banners",
+  "description": "Makes notification pop-up banners always dark (light text on dark background) instead of inverting the ambience color scheme.",
+  "category": "homescreen",
+  "infos": {
+    "maintainer": "jussirantala"
+  },
+  "compatible": ["5.2.0.*"]
+}

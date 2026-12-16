@@ -1,0 +1,20 @@
+--- a/usr/share/lipstick-jolla-home-qt5/notifications/NotificationPreview.qml
++++ b/usr/share/lipstick-jolla-home-qt5/notifications/NotificationPreview.qml
+@@ -217,7 +217,7 @@
+ 
+         opacity: 0.0
+         contentItem.clip: true
+-        palette.colorScheme: Theme.colorScheme == Theme.DarkOnLight ? Theme.LightOnDark : Theme.DarkOnLight
++        palette.colorScheme: Theme.LightOnDark
+ 
+         Behavior on height { NumberAnimation { duration: 150; easing.type: Easing.InQuad } }
+ 
+@@ -249,7 +249,7 @@
+             id: background
+ 
+             property color _color: popupArea.palette.colorScheme == Theme.LightOnDark
+-                                   ? Qt.tint("#8A8A8A", Theme.rgba(Theme.highlightColor, 0.5))
++                                   ? Qt.tint("#202020", Theme.rgba(Theme.highlightColor, 0.15))
+                                    : Qt.tint("#FFFFFF", Theme.rgba(Theme.highlightColor, 0.3))
+ 
+             anchors.fill: parent
