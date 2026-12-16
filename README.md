@@ -54,6 +54,11 @@ systemctl --user restart lipstick
 
 Or disable the patch in Patchmanager.
 
+## Compatibility
+
+Tested on Sailfish OS 5.2 (`lipstick-jolla-home-qt5` 1.27.18.2). Other versions may
+need the patch adjusted.
+
 ## Notes
 
 - OS updates that replace `lipstick-jolla-home-qt5` overwrite manual edits;
@@ -63,6 +68,19 @@ Or disable the patch in Patchmanager.
   diff does. The patch is released under the MIT license; Jolla's code remains
   theirs.
 - Use at your own risk.
+
+## Contributing
+
+Pull requests are welcome and go to `main` (no direct pushes). Use
+[Conventional Commits](https://www.conventionalcommits.org/) for commit and PR
+titles (`feat:`, `fix:`, `docs:`, `chore:`). Optional pre-commit checks
+(`sh -n` and JSON validation): `git config core.hooksPath .githooks`. See
+[AGENTS.md](AGENTS.md) for testing with `ROOT=/tmp/...`.
+
+## Support
+
+If you find this useful, you can support my work via the Sponsor button on
+this repository.
 
 ## License
 

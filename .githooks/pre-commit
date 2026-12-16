@@ -1,0 +1,10 @@
+#!/bin/sh
+# Fast sanity checks: shell syntax and JSON validity.
+# Enable with: git config core.hooksPath .githooks
+set -e
+for f in $(git diff --cached --name-only --diff-filter=ACM | grep '\.sh$' || true); do
+    sh -n "$f"
+done
+if git diff --cached --name-only | grep -qx 'patch.json'; then
+    python3 -m json.tool patch.json >/dev/null
+fi
